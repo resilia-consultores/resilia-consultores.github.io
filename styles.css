@@ -1,0 +1,120 @@
+/* Resilia · Identidad visual Carbono y diamante */
+:root{
+  --carbono:#121417; --aqua:#8FE3F0; --azul:#1E6A85; --acero:#A7B0BA; --nacar:#F4F6F7;
+  --lila:#C9B6E8; --durazno:#FFC9A8; --texto:#2A2E33; --suave:#5B636C; --linea:#E3E7EA;
+  --max:1120px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Manrope',system-ui,sans-serif;color:var(--texto);background:#fff;line-height:1.6;font-size:17px}
+img,svg{display:block;max-width:100%}
+a{color:var(--azul)}
+h1,h2,h3,.sans{font-family:'Instrument Sans',system-ui,sans-serif;color:var(--carbono);line-height:1.15;letter-spacing:-.01em}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+.eyebrow{font-family:'Instrument Sans',sans-serif;font-weight:600;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--azul);margin-bottom:10px}
+.cita{font-family:'Newsreader',serif;font-style:italic}
+section{padding:96px 0}
+.sec-title{font-size:clamp(1.8rem,3.4vw,2.6rem);font-weight:600;margin-bottom:14px;max-width:760px}
+.lead{font-size:1.1rem;color:var(--suave);max-width:680px}
+.spark{height:2px;background:linear-gradient(90deg,var(--lila),var(--durazno))}
+
+/* Navegación */
+.nav{position:sticky;top:0;z-index:10;background:rgba(18,20,23,.96);backdrop-filter:blur(6px);border-bottom:1px solid #22272d}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px;flex-wrap:wrap}
+.nav img{height:34px;width:auto}
+.nav ul{display:flex;gap:22px;list-style:none;flex-wrap:wrap}
+.nav ul a{color:#C9D0D6;text-decoration:none;font-family:'Instrument Sans',sans-serif;font-size:.92rem}
+.nav ul a:hover{color:var(--aqua)}
+.btn{display:inline-block;background:var(--aqua);color:var(--carbono);font-family:'Instrument Sans',sans-serif;font-weight:600;text-decoration:none;padding:12px 22px;border-radius:4px;min-height:44px}
+.btn:hover{background:#B5EEF6}
+@media (max-width:760px){.nav ul{display:none}}
+
+/* Portada */
+.hero{background:var(--carbono);color:#E8ECEF;padding:120px 0 110px;position:relative;overflow:hidden}
+.hero .facet{position:absolute;right:-120px;top:40px;width:520px;opacity:.9;pointer-events:none}
+.hero .eyebrow{color:var(--acero)}
+.hero h1{color:#fff;font-size:clamp(2.2rem,5.2vw,4rem);font-weight:600;max-width:1000px;margin:10px 0 22px;position:relative}
+.hero h1 em{font-style:normal;color:var(--aqua)}
+.hero .bar{width:84px;height:3px;background:var(--aqua);margin-bottom:22px}
+.hero p{font-size:1.2rem;color:#C9D0D6;max-width:620px;margin-bottom:34px;position:relative}
+@media (max-width:760px){.hero .facet{opacity:.35}}
+
+/* Sobre nosotros */
+.about-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:48px}
+.pillar{background:var(--nacar);padding:30px 26px;border-radius:6px}
+.pillar svg{width:64px;height:72px;margin-bottom:18px}
+.pillar h3{font-size:1.15rem;margin-bottom:8px}
+.pillar p{color:var(--texto)}
+@media (max-width:860px){.about-grid{grid-template-columns:1fr}}
+
+/* Qué resolvemos */
+.qgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:44px}
+.qcard{border:1px solid var(--linea);border-radius:6px;padding:28px}
+.qcard .num{font-family:'Instrument Sans',sans-serif;font-weight:700;color:var(--azul);font-size:.9rem;letter-spacing:.12em}
+.qcard h3{font-size:1.3rem;margin:8px 0 12px}
+.qcard .sol{font-family:'Instrument Sans',sans-serif;font-weight:600;color:var(--azul);margin-bottom:6px}
+.qcard p{color:var(--suave)}
+@media (max-width:760px){.qgrid{grid-template-columns:1fr}}
+
+/* Cómo lo hacemos */
+.method{background:var(--nacar)}
+.method-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:center;margin-top:40px}
+.moments{display:grid;gap:22px}
+.moment{display:flex;gap:16px;align-items:flex-start}
+.moment .k{flex:none;width:42px;height:48px}
+.moment h3{font-size:1.15rem;margin-bottom:4px}
+.moment p{color:var(--suave)}
+.fases{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 24px;margin-top:28px}
+.fases li{font-family:'Instrument Sans',sans-serif;font-size:.95rem;color:var(--carbono)}
+.fases b{color:var(--azul);margin-right:6px}
+@media (max-width:860px){.method-grid{grid-template-columns:1fr}}
+
+/* Por qué Resilia */
+.why{background:var(--carbono);color:#E8ECEF}
+.why h2{color:#fff}
+.why .eyebrow{color:var(--aqua)}
+.wgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:44px}
+.wgrid div{border-top:1px solid var(--aqua);padding-top:16px}
+.wgrid h3{color:#fff;font-size:1.1rem;margin-bottom:8px}
+.wgrid p{color:#B5BEC6;font-size:.98rem}
+@media (max-width:900px){.wgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.wgrid{grid-template-columns:1fr}}
+
+/* Valores y herramientas */
+.vgrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:22px;margin-top:40px}
+.vgrid div{border-top:2px solid var(--carbono);padding-top:14px}
+.vgrid h3{font-size:1.05rem;margin-bottom:6px}
+.vgrid p{color:var(--suave);font-size:.95rem}
+@media (max-width:960px){.vgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.tools{margin-top:64px;padding-top:40px;border-top:1px solid var(--linea)}
+.tgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:20px}
+.tgrid div{background:var(--nacar);border-radius:6px;padding:22px}
+.tgrid h3{font-size:1.05rem;margin-bottom:6px}
+.tgrid p{color:var(--suave);font-size:.95rem}
+@media (max-width:760px){.tgrid{grid-template-columns:1fr}}
+
+/* Equipo */
+.team{background:var(--nacar)}
+.team-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-top:44px}
+.person{background:#fff;border-radius:6px;padding:32px}
+.person h3{font-size:1.5rem;padding-left:14px;border-left:3px solid var(--aqua)}
+.person .rol{font-family:'Instrument Sans',sans-serif;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--azul);margin:6px 0 16px 17px}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.tags span{font-family:'Instrument Sans',sans-serif;font-size:.85rem;background:var(--nacar);color:var(--azul);padding:4px 10px;border-radius:3px}
+.duo-quote{font-size:1.5rem;color:var(--azul);margin-top:6px}
+@media (max-width:760px){.team-grid{grid-template-columns:1fr}}
+
+/* Contacto */
+.contact{background:var(--carbono);color:#E8ECEF}
+.contact h2{color:#fff}
+.contact h2 em{font-style:normal;color:var(--aqua)}
+.contact .lead{color:#C9D0D6}
+.cgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-top:48px;max-width:760px}
+.cgrid div{border-top:1px solid var(--aqua);padding-top:16px}
+.cgrid h3{color:#fff;font-size:1.2rem;margin-bottom:4px}
+.cgrid a{color:#C9D0D6;word-break:break-all}
+.cgrid a:hover{color:var(--aqua)}
+@media (max-width:560px){.cgrid{grid-template-columns:1fr}}
+footer{background:var(--carbono);color:var(--acero);font-size:.9rem;padding:28px 0 36px;border-top:1px solid #22272d}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+footer img{height:28px;width:auto}
